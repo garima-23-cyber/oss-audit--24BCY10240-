@@ -128,7 +128,6 @@ oss-audit-[Roll Number]/
 
 ## 📎 Submission  
 
-- GitHub Link: [Add Here]  
 - PDF Report: Submitted on VITyarthi  
 
 ---
